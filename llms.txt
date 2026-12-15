@@ -1,4 +1,4 @@
-# nycomplaints ![](reference/figures/hex-nycomplaints-sm.png)
+# nycomplaints ![](reference/figures/nycomplaints.png)
 
 The dataset comes from CouncilStat, which is used by many NYC Council
 district offices to enter and track constituent cases that can range
