@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# nycomplaints <img src="man/figures/hex-nycomplaints-sm.png" align="right" width="360">
+# nycomplaints <img src="man/figures/nycomplaints.png" align="right" width="224">
 
 <!-- badges: start -->
 

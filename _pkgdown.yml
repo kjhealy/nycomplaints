@@ -7,6 +7,10 @@ url: https://kjhealy.github.io/nycomplaints
 
 template:
   bootstrap: 5
+  opengraph:
+    image:
+      src: man/figures/nycomplaints.png
+      alt: "nycomplaints hex logo: a film still of an angry man in a white jacket gesturing in a New York street."
   bslib:
     base_font: {google: "IBM Plex Sans"}
     heading_font: {google: "IBM Plex Sans"}
