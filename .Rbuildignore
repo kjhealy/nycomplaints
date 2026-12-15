@@ -8,3 +8,4 @@
 ^scratch
 ^README.Rmd$
 ^LICENSE.md$
+^pkgdown$
